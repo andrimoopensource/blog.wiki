@@ -1,6 +1,6 @@
 # Andrimo - All About Android
 
-![Andrimo](assets/images/andrimo-home-page.png)
+![Andrimo Home Page](http://andrimo.com/assets/images/andrimo-home-page.png)
 
 ### Details
 
